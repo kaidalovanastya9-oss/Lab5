@@ -1,0 +1,305 @@
+#section_main {
+width: 100%;
+height: 100vh;
+}
+header {
+height: 10vh;
+width: 100%;
+background-color: rgb(219, 168, 29);
+display: flex;
+justify-content: center;
+position: fixed;
+z-index: 5;
+}
+nav {
+width: 90%;
+display: flex;
+align-items: center;
+justify-content:space-between;
+}
+#logo a {
+font-family: "Rubik Maps",
+system-ui;
+font-weight: 400;
+font-style: normal;
+font-size: 35pt;
+text-decoration: none;
+
+background-image: linear-
+gradient(to right, #d66c15,
+
+#0DFF15, #F739F7);
+background-clip: text;
+box-decoration-break: clone;
+}
+ul{
+display: flex;
+align-items: center;
+margin-right: 100px;
+}
+li {
+margin: 20px;
+list-style: none;
+}
+li a {
+font-family: "Roboto", sans-serif;
+font-size:25pt;
+font-weight: 300;
+text-decoration: none;
+color: #131212;
+}
+main {
+position: relative;
+}
+#main_picture {
+position: absolute;
+width: 914px;
+height: 503px;
+border-radius: 60px;
+overflow: hidden;
+top: 190px;
+left: 410px;
+z-index: 2;
+}
+
+#main_shadow {
+position: absolute;
+width: 914px;
+height: 503px;
+background-color:#d86011;
+border-radius: 60px;
+top: 140px;
+left: 460px;
+z-index: 1;
+}
+#quote {
+position: absolute;
+width: 452px;
+height: 412px;
+background-color: #fff;
+border-radius: 60px;
+position: absolute;
+top: 440px;
+left: 250px;
+z-index: 3;
+box-shadow: 3px 3px 10px
+10px rgb(201, 191, 191);
+padding-top: 20px;
+}
+.text {
+height: 70%;
+}
+#but {
+height: 30%;
+width: 452px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+#quote p {
+font-size: 40pt;
+margin-top: 0;
+margin-bottom: 0;
+}
+#text1 {
+
+font-family: "Roboto", sans-
+serif;
+
+font-style: italic;
+text-align: center;
+}
+#text2 {
+
+font-family: "Roboto", sans-
+serif;
+
+color: #DC9B32;
+margin-left: 20px;
+}
+button {
+width: 200px;
+height: 91px;
+background-color: #c53939;
+border: none;
+border-radius: 30px;
+font-size: 35pt;
+color: #070707;
+
+font-family: "Roboto", sans-
+serif;
+
+font-weight: 600;
+}
+
+
+
+
+#section_content {
+width: 100%;
+height: 100vh;
+padding: 100px;
+}
+#separator {
+height: 10vh;
+width: 100%;
+}
+#header {
+height: 7vh;
+width: 100%;
+}
+#header p {
+font-family: "Segoe Script", sans-serif;
+font-size: 35pt;
+margin: 0;
+text-align: center;
+color: #DC9B32;
+}
+#content 
+{
+height: 83vh;
+width: 100%;
+display: flex;
+justify-content: center;
+}
+.tour_maldiv {
+background-image: url(https://roll-club.kh.ua/wp-content/uploads/2023/03/4-siri-900h600-900x600.jpg.webp);
+background-repeat: no-repeat;
+}
+.tour_indon {
+background-image: url(https://roll-club.kh.ua/wp-content/uploads/2022/12/5-900x600.jpg.webp);
+background-repeat: no-repeat;
+}
+.tour_costa {
+background-image: url(https://roll-club.kh.ua/wp-content/uploads/2025/07/francuzka-z-shinkoju-900h600-900x600.jpg.webp);
+background-repeat: no-repeat;
+}
+.tour_bora {
+background-image: url(https://roll-club.kh.ua/wp-content/uploads/2025/07/gostrii-miks-900h600-900x600.jpg.webp);
+background-repeat: no-repeat;
+}
+.tour_london {
+background-image: url(https://roll-club.kh.ua/wp-content/uploads/2022/12/10-900x600.jpg.webp);
+background-repeat: no-repeat;
+}
+
+.tour_maui {
+background-image: url(https://roll-club.kh.ua/wp-content/uploads/2023/06/tropikano-900h600-900x600.jpg.webp);
+background-repeat: no-repeat;
+}
+#tours {
+width: 80%;
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+place-items: center;
+}
+.tour {
+width: 290px;
+height: 350px;
+background-color: #4b4848;
+border-radius: 40px;
+display: flex;
+justify-content: center;
+align-items:end
+}
+.tour p {
+font-size: 30pt;
+color:rgb(22, 20, 20);
+font-weight:lighter;
+font-family: "Segoe Script", sans-serif;
+}
+
+
+
+#section_contacts {
+width: 100%;
+height: 80vh;
+display: flex;
+padding:20px;
+}
+.images_tour {
+height: 80vh;
+width: 35%;
+padding: 30px 30px;
+position: relative;
+}
+.image_sea {
+height: 400px;
+width: 400px;
+border-radius:50%;
+border:10px solid white;
+background-image:
+url(https://omnomnom.dp.ua/image/cache/catalog/pizza_new/new/img_0655-500x500.jpg);
+background-repeat: no-repeat;
+background-size:cover;
+position: absolute;
+}
+.image_surf {
+height: 300px;
+width: 300px;
+border-radius:50%;
+border:10px solid white;
+background-image:
+url(https://omnomnom.dp.ua/image/cache/catalog/pizza_new/new/img_0715-250x250.jpg);
+background-repeat: no-repeat;
+position: absolute;
+left: 350px;
+top: 50px;
+}
+.image_shore {
+height: 500px;
+width: 500px;
+border-radius:50%;
+border:10px solid white;
+background-image:
+url(https://omnomnom.dp.ua/image/cache/catalog/pizza_new/new/img_0824%281%29-500x500.jpg);
+background-repeat: no-repeat;
+background-size:cover;
+position: absolute;
+left: 100px;
+top: 250px;
+}
+
+.contact_form {
+display: flex;
+height: 80vh;
+width: 65%;
+justify-content: center;
+align-items:center;
+}
+.contact_input {
+width: 700px;
+height: 400px;
+background-color: #e49f0c;
+border-radius:35px;
+padding: 40px;
+}
+#name_input {
+height: 70px;
+width: 600px;
+border:none;
+margin: 5px;
+}
+.container {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 7px;
+}
+#phone_input {
+height: 70px;
+width: 300px;
+border:none;
+margin: 5px;
+}
+#email_input {
+height: 70px;
+width: 280px;
+border:none;
+margin: 5px;
+}
+footer {
+width: 100%;
+height: 15vh;
+background-color: #db890d;
+}
+
